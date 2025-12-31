@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FarmacoPets | Farmacia Veterinaria en Cartagena</title>
+<meta name="description" content="FarmacoPets - Farmacia veterinaria en Cartagena. Medicamentos, alimentos, desparasitación y productos para mascotas. WhatsApp 320 591 1467">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f6f8fb;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #36a2eb, #4bc0c0);
+  color: white;
+  text-align: center;
+  padding: 22px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), 
+              url("img/fachada.jpg") center / cover no-repeat;
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 46px;
+}
+
+.hero span {
+  color: #ffce54;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ffce54;
+  color: #333;
+  padding: 14px 32px;
+  border-radius: 40px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* SECCIONES */
+section {
+  padding: 70px 25px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 34px;
+  color: #36a2eb;
+  margin-bottom: 30px;
+}
+
+/* GALERÍA */
+.galeria {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.15);
+}
+
+/* PRODUCTOS */
+.productos {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.producto {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+  transition: .3s;
+}
+
+.producto:hover {
+  transform: translateY(-6px);
+}
+
+.producto img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: #f2f2f2;
+  padding: 10px;
+}
+
+.producto h4 {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.producto p {
+  font-size: 14px;
+  color: #666;
+  padding: 0 10px 10px;
+}
+
+.producto a {
+  display: block;
+  margin: 10px;
+  background: #36a2eb;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+/* BOTÓN WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 14px 18px;
+  border-radius: 50px;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(0,0,0,.3);
+  text-decoration: none;
+  z-index: 999;
+}
+
+/* FOOTER */
+footer {
+  background: #36a2eb;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 60px;
+}
+</style>
+</head>
+
+<body>
+
+<header>🐾 FarmacoPets - Farmacia Veterinaria</header>
+
+<section class="hero">
+  <div>
+    <h1>Tu mascota en <span>buenas manos</span></h1>
+    <p>Farmacia veterinaria en Cartagena – Alpes 5 esquina<br>
+    📞 320 591 1467</p>
+    <a href="#productos" class="btn">Ver catálogo</a>
+  </div>
+</section>
+
+<section>
+  <h2>Nuestro local</h2>
+  <p style="margin-bottom:20px">Fotos reales del punto físico</p>
+
+  <div class="galeria">
+    <img src="img/fachada.jpg" alt="Fachada FarmacoPets">
+    <img src="img/interior.jpg" alt="Interior FarmacoPets">
+    <img src="img/local1.jpg" alt="Productos FarmacoPets">
+    <img src="img/local2.jpg" alt="Estanterías FarmacoPets">
+  </div>
+</section>
+
+<section id="productos">
+  <h2>Catálogo de productos</h2>
+
+  <div class="productos">
+
+    <div class="producto">
+      <img src="img/bravecto.png" alt="Bravecto">
+      <h4>Bravecto</h4>
+      <p>Antipulgas y garrapatas</p>
+      <a href="https://wa.me/573205911467?text=Hola%20quiero%20Bravecto">Pedir por WhatsApp</a>
+    </div>
+
+    <div class="producto">
+      <img src="img/credelio.png" alt="Credelio">
+      <h4>Credelio</h4>
+      <p>Protección mensual</p>
+      <a href="https://wa.me/573205911467?text=Hola%20quiero%20Credelio">Pedir por WhatsApp</a>
+    </div>
+
+    <div class="producto">
+      <img src="img/shampoo.png" alt="Shampoo veterinario">
+      <h4>Shampoo medicado</h4>
+      <p>Cuidado dermatológico</p>
+      <a href="https://wa.me/573205911467?text=Hola%20quiero%20shampoo%20veterinario">Pedir por WhatsApp</a>
+    </div>
+
+    <div class="producto">
+      <img src="img/alimento.png" alt="Alimento mascotas">
+      <h4>Agility • Chunky • Dogourmet</h4>
+      <p>Alimentos premium</p>
+      <a href="https://wa.me/573205911467?text=Hola%20quiero%20alimento%20para%20mi%20mascota">Pedir por WhatsApp</a>
+    </div>
+
+  </div>
+</section>
+
+<a class="whatsapp" href="https://wa.me/573205911467" target="_blank">💬 WhatsApp</a>
+
+<footer>
+© 2025 FarmacoPets — Cartagena, Alpes 5 esquina · Tel: 320 591 1467 🐾
+</footer>
+
+</body>
+</html>
